@@ -1,0 +1,2 @@
+Flora on Madison provides an , offering refined gowns that seamlessly align with the wedding’s aesthetic. Clients receive personalized styling consultations, ensuring that their choice reflects both their personal style and the grandeur of the occasion. Every detail, from fabric to fit, is chosen to enhance the wearer’s comfort and confidence. Book now by appointment only call 212-242-6160, +1 917 705 0527 or visit at 766 Madison Avenue, 66th Street, New York. 
+
